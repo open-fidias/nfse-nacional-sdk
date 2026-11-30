@@ -2,7 +2,7 @@
 // Este arquivo foi gerado pela Arquitetura JavaTM para Implementação de Referência (JAXB) de Bind XML, v2.2.8-b130911.1802 
 // Consulte <a href="http://java.sun.com/xml/jaxb">http://java.sun.com/xml/jaxb</a> 
 // Todas as modificações neste arquivo serão perdidas após a recompilação do esquema de origem. 
-// Gerado em: 2026.11.16 às 04:59:00 PM BRT 
+// Gerado em: 2026.11.26 às 10:29:27 AM BRT 
 //
 
 
@@ -24,9 +24,8 @@ import javax.xml.bind.annotation.XmlType;
  *   &lt;complexContent>
  *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
  *       &lt;sequence>
- *         &lt;element name="vBC" type="{http://www.sped.fazenda.gov.br/nfse}TSDec15V2" minOccurs="0"/>
- *         &lt;element name="vCalcAjusteBCLocImoveis" type="{http://www.sped.fazenda.gov.br/nfse}TSDec15V2" minOccurs="0"/>
- *         &lt;element name="vCalcAjusteBCIBSCBS" type="{http://www.sped.fazenda.gov.br/nfse}TSDec15V2" minOccurs="0"/>
+ *         &lt;element name="vBC" type="{http://www.sped.fazenda.gov.br/nfse}TSDec15V2"/>
+ *         &lt;element name="vCalcReeRepRes" type="{http://www.sped.fazenda.gov.br/nfse}TSDec15V2" minOccurs="0"/>
  *         &lt;element name="uf" type="{http://www.sped.fazenda.gov.br/nfse}TCRTCValoresIBSCBSUF"/>
  *         &lt;element name="mun" type="{http://www.sped.fazenda.gov.br/nfse}TCRTCValoresIBSCBSMun"/>
  *         &lt;element name="fed" type="{http://www.sped.fazenda.gov.br/nfse}TCRTCValoresIBSCBSFed"/>
@@ -41,18 +40,16 @@ import javax.xml.bind.annotation.XmlType;
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "TCRTCValoresIBSCBS", propOrder = {
     "vbc",
-    "vCalcAjusteBCLocImoveis",
-    "vCalcAjusteBCIBSCBS",
+    "vCalcReeRepRes",
     "uf",
     "mun",
     "fed"
 })
 public class TCRTCValoresIBSCBS {
 
-    @XmlElement(name = "vBC")
+    @XmlElement(name = "vBC", required = true)
     protected String vbc;
-    protected String vCalcAjusteBCLocImoveis;
-    protected String vCalcAjusteBCIBSCBS;
+    protected String vCalcReeRepRes;
     @XmlElement(required = true)
     protected TCRTCValoresIBSCBSUF uf;
     @XmlElement(required = true)
@@ -85,51 +82,27 @@ public class TCRTCValoresIBSCBS {
     }
 
     /**
-     * Obtém o valor da propriedade vCalcAjusteBCLocImoveis.
+     * Obtém o valor da propriedade vCalcReeRepRes.
      * 
      * @return
      *     possible object is
      *     {@link String }
      *     
      */
-    public String getVCalcAjusteBCLocImoveis() {
-        return vCalcAjusteBCLocImoveis;
+    public String getVCalcReeRepRes() {
+        return vCalcReeRepRes;
     }
 
     /**
-     * Define o valor da propriedade vCalcAjusteBCLocImoveis.
+     * Define o valor da propriedade vCalcReeRepRes.
      * 
      * @param value
      *     allowed object is
      *     {@link String }
      *     
      */
-    public void setVCalcAjusteBCLocImoveis(String value) {
-        this.vCalcAjusteBCLocImoveis = value;
-    }
-
-    /**
-     * Obtém o valor da propriedade vCalcAjusteBCIBSCBS.
-     * 
-     * @return
-     *     possible object is
-     *     {@link String }
-     *     
-     */
-    public String getVCalcAjusteBCIBSCBS() {
-        return vCalcAjusteBCIBSCBS;
-    }
-
-    /**
-     * Define o valor da propriedade vCalcAjusteBCIBSCBS.
-     * 
-     * @param value
-     *     allowed object is
-     *     {@link String }
-     *     
-     */
-    public void setVCalcAjusteBCIBSCBS(String value) {
-        this.vCalcAjusteBCIBSCBS = value;
+    public void setVCalcReeRepRes(String value) {
+        this.vCalcReeRepRes = value;
     }
 
     /**

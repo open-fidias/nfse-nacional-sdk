@@ -2,14 +2,12 @@
 // Este arquivo foi gerado pela Arquitetura JavaTM para Implementação de Referência (JAXB) de Bind XML, v2.2.8-b130911.1802 
 // Consulte <a href="http://java.sun.com/xml/jaxb">http://java.sun.com/xml/jaxb</a> 
 // Todas as modificações neste arquivo serão perdidas após a recompilação do esquema de origem. 
-// Gerado em: 2026.11.16 às 04:59:00 PM BRT 
+// Gerado em: 2026.11.26 às 10:29:27 AM BRT 
 //
 
 
 package br.com.nfse.xsd;
 
-import java.util.ArrayList;
-import java.util.List;
 import javax.xml.bind.annotation.XmlAccessType;
 import javax.xml.bind.annotation.XmlAccessorType;
 import javax.xml.bind.annotation.XmlElement;
@@ -26,9 +24,11 @@ import javax.xml.bind.annotation.XmlType;
  *   &lt;complexContent>
  *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
  *       &lt;sequence>
- *         &lt;element name="cMun" type="{http://www.sped.fazenda.gov.br/nfse}TSCodMunIBGE"/>
- *         &lt;element name="gLocacao" type="{http://www.sped.fazenda.gov.br/nfse}TCRTCLocacaoImovel" minOccurs="0"/>
- *         &lt;element name="gUnidImob" type="{http://www.sped.fazenda.gov.br/nfse}TCRTCUnidadesImobiliarias" maxOccurs="99" minOccurs="0"/>
+ *         &lt;element name="inscImobFisc" type="{http://www.sped.fazenda.gov.br/nfse}TSInscImobFisc" minOccurs="0"/>
+ *         &lt;choice>
+ *           &lt;element name="cCIB" type="{http://www.sped.fazenda.gov.br/nfse}TSCodCIB"/>
+ *           &lt;element name="end" type="{http://www.sped.fazenda.gov.br/nfse}TCEnderObraEvento"/>
+ *         &lt;/choice>
  *       &lt;/sequence>
  *     &lt;/restriction>
  *   &lt;/complexContent>
@@ -39,92 +39,87 @@ import javax.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "TCRTCInfoImovel", propOrder = {
-    "cMun",
-    "gLocacao",
-    "gUnidImob"
+    "inscImobFisc",
+    "ccib",
+    "end"
 })
 public class TCRTCInfoImovel {
 
-    @XmlElement(required = true)
-    protected String cMun;
-    protected TCRTCLocacaoImovel gLocacao;
-    protected List<TCRTCUnidadesImobiliarias> gUnidImob;
+    protected String inscImobFisc;
+    @XmlElement(name = "cCIB")
+    protected String ccib;
+    protected TCEnderObraEvento end;
 
     /**
-     * Obtém o valor da propriedade cMun.
+     * Obtém o valor da propriedade inscImobFisc.
      * 
      * @return
      *     possible object is
      *     {@link String }
      *     
      */
-    public String getCMun() {
-        return cMun;
+    public String getInscImobFisc() {
+        return inscImobFisc;
     }
 
     /**
-     * Define o valor da propriedade cMun.
+     * Define o valor da propriedade inscImobFisc.
      * 
      * @param value
      *     allowed object is
      *     {@link String }
      *     
      */
-    public void setCMun(String value) {
-        this.cMun = value;
+    public void setInscImobFisc(String value) {
+        this.inscImobFisc = value;
     }
 
     /**
-     * Obtém o valor da propriedade gLocacao.
+     * Obtém o valor da propriedade ccib.
      * 
      * @return
      *     possible object is
-     *     {@link TCRTCLocacaoImovel }
+     *     {@link String }
      *     
      */
-    public TCRTCLocacaoImovel getGLocacao() {
-        return gLocacao;
+    public String getCCIB() {
+        return ccib;
     }
 
     /**
-     * Define o valor da propriedade gLocacao.
+     * Define o valor da propriedade ccib.
      * 
      * @param value
      *     allowed object is
-     *     {@link TCRTCLocacaoImovel }
+     *     {@link String }
      *     
      */
-    public void setGLocacao(TCRTCLocacaoImovel value) {
-        this.gLocacao = value;
+    public void setCCIB(String value) {
+        this.ccib = value;
     }
 
     /**
-     * Gets the value of the gUnidImob property.
+     * Obtém o valor da propriedade end.
      * 
-     * <p>
-     * This accessor method returns a reference to the live list,
-     * not a snapshot. Therefore any modification you make to the
-     * returned list will be present inside the JAXB object.
-     * This is why there is not a <CODE>set</CODE> method for the gUnidImob property.
-     * 
-     * <p>
-     * For example, to add a new item, do as follows:
-     * <pre>
-     *    getGUnidImob().add(newItem);
-     * </pre>
-     * 
-     * 
-     * <p>
-     * Objects of the following type(s) are allowed in the list
-     * {@link TCRTCUnidadesImobiliarias }
-     * 
-     * 
+     * @return
+     *     possible object is
+     *     {@link TCEnderObraEvento }
+     *     
      */
-    public List<TCRTCUnidadesImobiliarias> getGUnidImob() {
-        if (gUnidImob == null) {
-            gUnidImob = new ArrayList<TCRTCUnidadesImobiliarias>();
-        }
-        return this.gUnidImob;
+    public TCEnderObraEvento getEnd() {
+        return end;
+    }
+
+    /**
+     * Define o valor da propriedade end.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link TCEnderObraEvento }
+     *     
+     */
+    public void setEnd(TCEnderObraEvento value) {
+        this.end = value;
     }
 
 }

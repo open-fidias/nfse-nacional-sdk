@@ -2,7 +2,7 @@
 // Este arquivo foi gerado pela Arquitetura JavaTM para Implementação de Referência (JAXB) de Bind XML, v2.2.8-b130911.1802 
 // Consulte <a href="http://java.sun.com/xml/jaxb">http://java.sun.com/xml/jaxb</a> 
 // Todas as modificações neste arquivo serão perdidas após a recompilação do esquema de origem. 
-// Gerado em: 2026.11.16 às 04:59:00 PM BRT 
+// Gerado em: 2026.11.26 às 10:29:27 AM BRT 
 //
 
 
@@ -61,16 +61,16 @@ public class ObjectFactory {
     private final static QName _CanonicalizationMethod_QNAME = new QName("http://www.w3.org/2000/09/xmldsig#", "CanonicalizationMethod");
     private final static QName _SignedInfo_QNAME = new QName("http://www.w3.org/2000/09/xmldsig#", "SignedInfo");
     private final static QName _Manifest_QNAME = new QName("http://www.w3.org/2000/09/xmldsig#", "Manifest");
-    private final static QName _PGPDataTypePGPKeyID_QNAME = new QName("http://www.w3.org/2000/09/xmldsig#", "PGPKeyID");
-    private final static QName _PGPDataTypePGPKeyPacket_QNAME = new QName("http://www.w3.org/2000/09/xmldsig#", "PGPKeyPacket");
-    private final static QName _SignatureMethodTypeHMACOutputLength_QNAME = new QName("http://www.w3.org/2000/09/xmldsig#", "HMACOutputLength");
-    private final static QName _SPKIDataTypeSPKISexp_QNAME = new QName("http://www.w3.org/2000/09/xmldsig#", "SPKISexp");
     private final static QName _TransformTypeXPath_QNAME = new QName("http://www.w3.org/2000/09/xmldsig#", "XPath");
+    private final static QName _SignatureMethodTypeHMACOutputLength_QNAME = new QName("http://www.w3.org/2000/09/xmldsig#", "HMACOutputLength");
     private final static QName _X509DataTypeX509IssuerSerial_QNAME = new QName("http://www.w3.org/2000/09/xmldsig#", "X509IssuerSerial");
     private final static QName _X509DataTypeX509CRL_QNAME = new QName("http://www.w3.org/2000/09/xmldsig#", "X509CRL");
     private final static QName _X509DataTypeX509SubjectName_QNAME = new QName("http://www.w3.org/2000/09/xmldsig#", "X509SubjectName");
     private final static QName _X509DataTypeX509SKI_QNAME = new QName("http://www.w3.org/2000/09/xmldsig#", "X509SKI");
     private final static QName _X509DataTypeX509Certificate_QNAME = new QName("http://www.w3.org/2000/09/xmldsig#", "X509Certificate");
+    private final static QName _SPKIDataTypeSPKISexp_QNAME = new QName("http://www.w3.org/2000/09/xmldsig#", "SPKISexp");
+    private final static QName _PGPDataTypePGPKeyID_QNAME = new QName("http://www.w3.org/2000/09/xmldsig#", "PGPKeyID");
+    private final static QName _PGPDataTypePGPKeyPacket_QNAME = new QName("http://www.w3.org/2000/09/xmldsig#", "PGPKeyPacket");
 
     /**
      * Create a new ObjectFactory that can be used to create new instances of schema derived classes for package: br.com.nfse.xsd
@@ -320,14 +320,6 @@ public class ObjectFactory {
     }
 
     /**
-     * Create an instance of {@link TCListaDocAjusteBC }
-     * 
-     */
-    public TCListaDocAjusteBC createTCListaDocAjusteBC() {
-        return new TCListaDocAjusteBC();
-    }
-
-    /**
      * Create an instance of {@link TCInfoTributacao }
      * 
      */
@@ -352,11 +344,11 @@ public class ObjectFactory {
     }
 
     /**
-     * Create an instance of {@link TCRTCLocacaoImovel }
+     * Create an instance of {@link TCInfoDedRed }
      * 
      */
-    public TCRTCLocacaoImovel createTCRTCLocacaoImovel() {
-        return new TCRTCLocacaoImovel();
+    public TCInfoDedRed createTCInfoDedRed() {
+        return new TCInfoDedRed();
     }
 
     /**
@@ -413,14 +405,6 @@ public class ObjectFactory {
      */
     public TCRTCTotalCBSCredPres createTCRTCTotalCBSCredPres() {
         return new TCRTCTotalCBSCredPres();
-    }
-
-    /**
-     * Create an instance of {@link TCRTCInfoBensMoveis }
-     * 
-     */
-    public TCRTCInfoBensMoveis createTCRTCInfoBensMoveis() {
-        return new TCRTCInfoBensMoveis();
     }
 
     /**
@@ -488,14 +472,6 @@ public class ObjectFactory {
     }
 
     /**
-     * Create an instance of {@link TCRTCInfoTribIBSCBS }
-     * 
-     */
-    public TCRTCInfoTribIBSCBS createTCRTCInfoTribIBSCBS() {
-        return new TCRTCInfoTribIBSCBS();
-    }
-
-    /**
      * Create an instance of {@link TCTribTotal }
      * 
      */
@@ -525,6 +501,14 @@ public class ObjectFactory {
      */
     public TE202201 createTE202201() {
         return new TE202201();
+    }
+
+    /**
+     * Create an instance of {@link TCDocDedRed }
+     * 
+     */
+    public TCDocDedRed createTCDocDedRed() {
+        return new TCDocDedRed();
     }
 
     /**
@@ -616,6 +600,22 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link TCRTCInfoTributosIBSCBS }
+     * 
+     */
+    public TCRTCInfoTributosIBSCBS createTCRTCInfoTributosIBSCBS() {
+        return new TCRTCInfoTributosIBSCBS();
+    }
+
+    /**
+     * Create an instance of {@link TCListaDocDedRed }
+     * 
+     */
+    public TCListaDocDedRed createTCListaDocDedRed() {
+        return new TCListaDocDedRed();
+    }
+
+    /**
      * Create an instance of {@link TCDocNFNFS }
      * 
      */
@@ -640,14 +640,6 @@ public class ObjectFactory {
     }
 
     /**
-     * Create an instance of {@link TCEnderImovel }
-     * 
-     */
-    public TCEnderImovel createTCEnderImovel() {
-        return new TCEnderImovel();
-    }
-
-    /**
      * Create an instance of {@link TCRTCListaDocFornec }
      * 
      */
@@ -664,19 +656,19 @@ public class ObjectFactory {
     }
 
     /**
-     * Create an instance of {@link TCRTCUnidadesImobiliarias }
-     * 
-     */
-    public TCRTCUnidadesImobiliarias createTCRTCUnidadesImobiliarias() {
-        return new TCRTCUnidadesImobiliarias();
-    }
-
-    /**
      * Create an instance of {@link TCRTCInfoTributosDif }
      * 
      */
     public TCRTCInfoTributosDif createTCRTCInfoTributosDif() {
         return new TCRTCInfoTributosDif();
+    }
+
+    /**
+     * Create an instance of {@link TCRTCListaDoc }
+     * 
+     */
+    public TCRTCListaDoc createTCRTCListaDoc() {
+        return new TCRTCListaDoc();
     }
 
     /**
@@ -688,19 +680,19 @@ public class ObjectFactory {
     }
 
     /**
-     * Create an instance of {@link TCRTCValoresBCImoveis }
-     * 
-     */
-    public TCRTCValoresBCImoveis createTCRTCValoresBCImoveis() {
-        return new TCRTCValoresBCImoveis();
-    }
-
-    /**
      * Create an instance of {@link TCInfNFSe }
      * 
      */
     public TCInfNFSe createTCInfNFSe() {
         return new TCInfNFSe();
+    }
+
+    /**
+     * Create an instance of {@link TCRTCInfoReeRepRes }
+     * 
+     */
+    public TCRTCInfoReeRepRes createTCRTCInfoReeRepRes() {
+        return new TCRTCInfoReeRepRes();
     }
 
     /**
@@ -768,14 +760,6 @@ public class ObjectFactory {
     }
 
     /**
-     * Create an instance of {@link TCInfoAjusteBC }
-     * 
-     */
-    public TCInfoAjusteBC createTCInfoAjusteBC() {
-        return new TCInfoAjusteBC();
-    }
-
-    /**
      * Create an instance of {@link TCRTCValoresIBSCBSFed }
      * 
      */
@@ -805,14 +789,6 @@ public class ObjectFactory {
      */
     public TCAtvEvento createTCAtvEvento() {
         return new TCAtvEvento();
-    }
-
-    /**
-     * Create an instance of {@link TCDocAjusteBC }
-     * 
-     */
-    public TCDocAjusteBC createTCDocAjusteBC() {
-        return new TCDocAjusteBC();
     }
 
     /**
@@ -1309,21 +1285,12 @@ public class ObjectFactory {
     }
 
     /**
-     * Create an instance of {@link JAXBElement }{@code <}{@link byte[]}{@code >}}
+     * Create an instance of {@link JAXBElement }{@code <}{@link String }{@code >}}
      * 
      */
-    @XmlElementDecl(namespace = "http://www.w3.org/2000/09/xmldsig#", name = "PGPKeyID", scope = PGPDataType.class)
-    public JAXBElement<byte[]> createPGPDataTypePGPKeyID(byte[] value) {
-        return new JAXBElement<byte[]>(_PGPDataTypePGPKeyID_QNAME, byte[].class, PGPDataType.class, ((byte[]) value));
-    }
-
-    /**
-     * Create an instance of {@link JAXBElement }{@code <}{@link byte[]}{@code >}}
-     * 
-     */
-    @XmlElementDecl(namespace = "http://www.w3.org/2000/09/xmldsig#", name = "PGPKeyPacket", scope = PGPDataType.class)
-    public JAXBElement<byte[]> createPGPDataTypePGPKeyPacket(byte[] value) {
-        return new JAXBElement<byte[]>(_PGPDataTypePGPKeyPacket_QNAME, byte[].class, PGPDataType.class, ((byte[]) value));
+    @XmlElementDecl(namespace = "http://www.w3.org/2000/09/xmldsig#", name = "XPath", scope = TransformType.class)
+    public JAXBElement<String> createTransformTypeXPath(String value) {
+        return new JAXBElement<String>(_TransformTypeXPath_QNAME, String.class, TransformType.class, value);
     }
 
     /**
@@ -1333,24 +1300,6 @@ public class ObjectFactory {
     @XmlElementDecl(namespace = "http://www.w3.org/2000/09/xmldsig#", name = "HMACOutputLength", scope = SignatureMethodType.class)
     public JAXBElement<BigInteger> createSignatureMethodTypeHMACOutputLength(BigInteger value) {
         return new JAXBElement<BigInteger>(_SignatureMethodTypeHMACOutputLength_QNAME, BigInteger.class, SignatureMethodType.class, value);
-    }
-
-    /**
-     * Create an instance of {@link JAXBElement }{@code <}{@link byte[]}{@code >}}
-     * 
-     */
-    @XmlElementDecl(namespace = "http://www.w3.org/2000/09/xmldsig#", name = "SPKISexp", scope = SPKIDataType.class)
-    public JAXBElement<byte[]> createSPKIDataTypeSPKISexp(byte[] value) {
-        return new JAXBElement<byte[]>(_SPKIDataTypeSPKISexp_QNAME, byte[].class, SPKIDataType.class, ((byte[]) value));
-    }
-
-    /**
-     * Create an instance of {@link JAXBElement }{@code <}{@link String }{@code >}}
-     * 
-     */
-    @XmlElementDecl(namespace = "http://www.w3.org/2000/09/xmldsig#", name = "XPath", scope = TransformType.class)
-    public JAXBElement<String> createTransformTypeXPath(String value) {
-        return new JAXBElement<String>(_TransformTypeXPath_QNAME, String.class, TransformType.class, value);
     }
 
     /**
@@ -1396,6 +1345,33 @@ public class ObjectFactory {
     @XmlElementDecl(namespace = "http://www.w3.org/2000/09/xmldsig#", name = "X509Certificate", scope = X509DataType.class)
     public JAXBElement<byte[]> createX509DataTypeX509Certificate(byte[] value) {
         return new JAXBElement<byte[]>(_X509DataTypeX509Certificate_QNAME, byte[].class, X509DataType.class, ((byte[]) value));
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link byte[]}{@code >}}
+     * 
+     */
+    @XmlElementDecl(namespace = "http://www.w3.org/2000/09/xmldsig#", name = "SPKISexp", scope = SPKIDataType.class)
+    public JAXBElement<byte[]> createSPKIDataTypeSPKISexp(byte[] value) {
+        return new JAXBElement<byte[]>(_SPKIDataTypeSPKISexp_QNAME, byte[].class, SPKIDataType.class, ((byte[]) value));
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link byte[]}{@code >}}
+     * 
+     */
+    @XmlElementDecl(namespace = "http://www.w3.org/2000/09/xmldsig#", name = "PGPKeyID", scope = PGPDataType.class)
+    public JAXBElement<byte[]> createPGPDataTypePGPKeyID(byte[] value) {
+        return new JAXBElement<byte[]>(_PGPDataTypePGPKeyID_QNAME, byte[].class, PGPDataType.class, ((byte[]) value));
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link byte[]}{@code >}}
+     * 
+     */
+    @XmlElementDecl(namespace = "http://www.w3.org/2000/09/xmldsig#", name = "PGPKeyPacket", scope = PGPDataType.class)
+    public JAXBElement<byte[]> createPGPDataTypePGPKeyPacket(byte[] value) {
+        return new JAXBElement<byte[]>(_PGPDataTypePGPKeyPacket_QNAME, byte[].class, PGPDataType.class, ((byte[]) value));
     }
 
 }
