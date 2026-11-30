@@ -11,20 +11,7 @@
     <description>Cliente Java para integração simplificada com a NFS-e Nacional</description>
     <url>https://github.com/open-fidias/nfse-nacional-sdk</url>
     <inceptionYear>2025</inceptionYear>
-
-    <repositories>
-        <repository>
-            <id>jr-ce-snapshots</id>
-            <url>https://jfrog.io</url>
-            <releases>
-                <enabled>false</enabled>
-            </releases>
-            <snapshots>
-                <enabled>false</enabled>
-            </snapshots>
-        </repository>
-    </repositories>
-    
+   
     <licenses>
         <license>
             <name>MIT License</name>
@@ -119,7 +106,7 @@
         <dependency>
             <groupId>net.sf.jasperreports</groupId>
             <artifactId>jasperreports-fonts</artifactId>
-            <version>6.21.3</version>
+            <version>${jasperreports.version}</version>
         </dependency>
 
         <!-- https://mvnrepository.com/artifact/net.sf.jasperreports/jasperreports-functions-->
